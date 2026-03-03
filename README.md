@@ -1,4 +1,6 @@
  Backtests Don’t Fail — Data Does
+
+ 
 When strategies underperform in live markets, logic is blamed. Parameters are adjusted. Models are
 retrained. Rarely is the dataset interrogated with equal scrutiny. Backtests rely entirely on historical
 inputs. If those inputs contain survivorship bias, timestamp drift, silent revisions, or missing sessions,
